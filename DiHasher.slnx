@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DiHasher.Tests/DiHasher.Tests.csproj" />
+  <Project Path="DiHasher/DiHasher.csproj" />
+</Solution>
