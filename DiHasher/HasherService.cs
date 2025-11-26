@@ -25,7 +25,7 @@ public class HasherService(
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, "Failed to get compute hash for input: {Input}", input);
+            logger.LogError(ex, "Failed to compute hash for input: {Input}", input);
 
             return ex;
         }
